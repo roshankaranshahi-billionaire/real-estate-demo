@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Builder Admin Panel – Demo</title>
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+  <header class="admin-header">
+    <div>
+      <h1>Builder Admin Panel</h1>
+      <p>Local demo persistence only — not production authentication or shared cloud storage.</p>
+    </div>
+    <a href="index.html" class="btn-outline">View Public Site</a>
+  </header>
+
+  <main class="admin-container">
+    <section class="kpi-row" id="leadKpis"></section>
+
+    <section class="panel">
+      <h2>Project &amp; Legal Settings</h2>
+      <form id="projectForm" class="grid-2"></form>
+    </section>
+
+    <section class="panel">
+      <h2>1 BHK &amp; 2 BHK Flat Management</h2>
+      <form id="flatsForm" class="grid-2"></form>
+    </section>
+
+    <section class="panel">
+      <h2>Amenities Selection</h2>
+      <div id="amenitiesEditor" class="checks-grid"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Upload / Replace Images (Drag &amp; Drop or File Picker)</h2>
+      <div class="upload-row">
+        <select id="uploadCategory"></select>
+        <input type="text" id="uploadCaption" placeholder="Photo caption (e.g. Sample Living Room)" />
+        <label class="dropzone" id="dropzone">
+          Drop image here or click to select
+          <input type="file" id="uploadFile" accept="image/*" hidden />
+        </label>
+      </div>
+      <div id="uploadPreview" class="preview-grid"></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-top">
+        <h2>Customer Enquiries &amp; Site Visits</h2>
+        <div class="filters">
+          <input type="search" id="leadSearch" placeholder="Search name, mobile, ID..." />
+          <select id="leadConfigFilter">
+            <option value="">All Configs</option>
+            <option value="1 BHK">1 BHK</option>
+            <option value="2 BHK">2 BHK</option>
+          </select>
+          <button type="button" id="exportCsvBtn">Export CSV</button>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th><th>Type</th><th>Name</th><th>Mobile</th>
+              <th>Config</th><th>Date / Slot</th><th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="leadsTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script src="admin.js"></script>
+</body>
+</html>

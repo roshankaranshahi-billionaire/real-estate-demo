@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Demo Residency – Luxury 1 & 2 BHK Residences</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Glassmorphic Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-row">
+      <a href="#top" class="brand">
+        <span class="brand-mark" id="brandMark">DR</span>
+        <div class="brand-text">
+          <span class="brand-name" id="headerProjectName">Demo Residency</span>
+          <span class="brand-sub" id="headerLocality">Private Residences</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#overview">The Project</a>
+        <a href="#sample-flats">Residences</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#floor-plans">Floor Plans</a>
+        <a href="#amenities">Amenities</a>
+        <a href="#location">Location</a>
+        <a href="#site-visit" class="btn btn-gold btn-sm">Book Site Visit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. CINEMATIC HERO (85vh) -->
+    <section class="hero">
+      <div class="hero-slider" id="heroSlider"></div>
+      <div class="hero-scrim"></div>
+      <div class="container hero-content">
+        <span class="hero-eyebrow" id="heroEyebrow">DEMO SHOWCASE • REPRESENTATIVE VISUALS</span>
+        <h1 class="hero-title">Crafted for<br /><em>Elevated Living</em></h1>
+        <p class="hero-meta" id="heroMeta">Demo Residency • General Locality • 1 BHK & 2 BHK Residences</p>
+        <div class="hero-actions">
+          <a href="#sample-flats" class="btn btn-gold">Explore Residences</a>
+          <a href="#site-visit" class="btn btn-outline-light">Book Site Visit</a>
+          <a href="#" id="heroWhatsappBtn" target="_blank" rel="noopener" class="btn btn-bronze">WhatsApp</a>
+        </div>
+        <div class="hero-dots" id="heroDots"></div>
+      </div>
+      <div class="hero-scroll-hint">Scroll to Explore ↓</div>
+    </section>
+
+    <!-- 2. EDITORIAL PROJECT INTRO -->
+    <section id="overview" class="section section-ivory">
+      <div class="container">
+        <div class="editorial-split">
+          <div class="editorial-copy">
+            <span class="eyebrow">THE VISION</span>
+            <h2 class="serif-title" id="projTitle">Demo Residency</h2>
+            <p class="lead-copy" id="projDescription">
+              Thoughtfully proportioned 1 BHK and 2 BHK residences designed around natural light, calm palettes, and effortless everyday connectivity.
+            </p>
+            <div class="highlights-strip" id="projectInfoGrid"></div>
+            <div class="legal-line" id="legalInfoBox"></div>
+          </div>
+          <div class="editorial-visual">
+            <img id="overviewFeatureImg"
+                 src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85"
+                 alt="Modern architectural residence"
+                 data-caption="Architectural Vision (Representative Visual)" />
+            <div class="floating-stat">
+              <span>Configurations</span>
+              <strong>1 & 2 BHK</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ASYMMETRICAL SAMPLE FLATS SHOWCASE -->
+    <section id="sample-flats" class="section section-beige">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">SIGNATURE RESIDENCES</span>
+          <h2 class="serif-title">Sample Flat Showcase</h2>
+          <p>Large-format representative interiors curated to help you envision your future home.</p>
+        </div>
+        <div id="sampleFlatsEditorial"></div>
+      </div>
+    </section>
+
+    <!-- 4. BROCHURE-STYLE IMAGE GALLERY -->
+    <section id="gallery" class="section section-charcoal">
+      <div class="container">
+        <div class="section-head split-head">
+          <div>
+            <span class="eyebrow light">VISUAL BROCHURE</span>
+            <h2 class="serif-title light">Curated Gallery</h2>
+          </div>
+          <div class="carousel-controls">
+            <button class="circle-btn" id="carouselPrev" aria-label="Previous">‹</button>
+            <button class="circle-btn" id="carouselNext" aria-label="Next">›</button>
+          </div>
+        </div>
+        <div class="category-tabs" id="galleryTabs"></div>
+        <div class="carousel-track" id="carouselTrack"></div>
+        <p class="gallery-hint">Swipe horizontally • Tap any photograph for full-screen zoom</p>
+      </div>
+    </section>
+
+    <!-- 5. FLOOR PLANS -->
+    <section id="floor-plans" class="section section-ivory">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">SPATIAL PLANNING</span>
+          <h2 class="serif-title">Floor Plans</h2>
+          <p>Editable demo layouts — verify final carpet areas and sanctioned plans with the builder.</p>
+        </div>
+        <div class="plans-editorial" id="floorPlansGrid"></div>
+      </div>
+    </section>
+
+    <!-- 6. AMENITIES & PRICING -->
+    <section id="amenities" class="section section-beige">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">EVERYDAY COMFORTS</span>
+          <h2 class="serif-title">Amenities & Lifestyle</h2>
+        </div>
+        <div class="amenities-band" id="amenitiesGrid"></div>
+
+        <div class="pricing-band" id="pricing">
+          <div class="section-head center" style="margin-top: 64px;">
+            <span class="eyebrow">AVAILABILITY & INVESTMENT</span>
+            <h2 class="serif-title">Residences & Pricing</h2>
+          </div>
+          <div class="pricing-editorial" id="pricingGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. LOCATION & PRIVACY-SAFE MAP -->
+    <section id="location" class="section section-ivory">
+      <div class="container">
+        <div class="location-editorial">
+          <div class="location-copy">
+            <span class="eyebrow">CONNECTIVITY</span>
+            <h2 class="serif-title">A Well-Connected Address</h2>
+            <p class="lead-copy">Only the general locality is displayed publicly. Exact building pin and entry directions are shared privately after your enquiry.</p>
+            <div class="landmarks-list" id="landmarksList"></div>
+            <button type="button" class="btn btn-gold" id="requestLocationBtn" style="margin-top: 20px;">
+              Get Exact Location on WhatsApp
+            </button>
+          </div>
+          <div class="location-visual">
+            <div class="map-art-card">
+              <div class="map-pulse"></div>
+              <div class="map-pin-label">
+                <strong id="mapLocality">General Locality</strong>
+                <span>Approximate Zone Only</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CONSTRUCTION PROGRESS -->
+    <section id="construction" class="section section-beige">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">MILESTONES</span>
+          <h2 class="serif-title">Construction Progress</h2>
+        </div>
+        <div class="timeline-editorial" id="constructionGrid"></div>
+      </div>
+    </section>
+
+    <!-- 9. PRIVATE SITE VISIT BOOKING -->
+    <section id="site-visit" class="section section-charcoal">
+      <div class="container">
+        <div class="visit-layout">
+          <div class="visit-copy">
+            <span class="eyebrow light">PRIVATE VIEWING</span>
+            <h2 class="serif-title light">Schedule Your Site Visit</h2>
+            <p class="light-muted">Experience the sample flat, review layouts, and discuss payment plans with the project advisor.</p>
+            <div class="contact-strip light-muted" id="contactStrip"></div>
+          </div>
+          <form id="siteVisitForm" class="lead-form-luxury">
+            <div class="form-grid">
+              <label>Full Name *<input type="text" name="name" required placeholder="Your full name" /></label>
+              <label>Mobile Number *<input type="tel" name="mobile" required pattern="[0-9]{10}" placeholder="10-digit mobile" /></label>
+              <label>WhatsApp Number *<input type="tel" name="whatsapp" required pattern="[0-9]{10}" placeholder="10-digit WhatsApp" /></label>
+              <label>Preferred Residence
+                <select name="config">
+                  <option value="1 BHK">1 BHK Residence</option>
+                  <option value="2 BHK">2 BHK Residence</option>
+                </select>
+              </label>
+              <label>Preferred Date *<input type="date" name="date" required /></label>
+              <label>Preferred Time *<input type="time" name="time" required /></label>
+              <label>Visitors<input type="number" name="visitors" min="1" max="10" value="2" /></label>
+              <label>Special Requests<input type="text" name="notes" placeholder="Floor, parking, Vastu..." /></label>
+            </div>
+            <button type="submit" class="btn btn-gold btn-block" style="margin-top: 20px;">Book My Site Visit</button>
+            <div id="visitConfirmation" class="confirmation-box hidden"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. FAQ -->
+    <section id="trust" class="section section-ivory">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">BUYER GUIDE</span>
+          <h2 class="serif-title">Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-list" id="faqList"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid" id="footerGrid"></div>
+  </footer>
+
+  <!-- Full-screen Image Lightbox -->
+  <div class="lightbox hidden" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">✕</button>
+    <img id="lightboxImg" src="" alt="Enlarged view" />
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <!-- Desktop Floating Quick Actions -->
+  <div class="floating-dock" aria-label="Quick enquiries">
+    <button type="button" class="dock-btn" data-widget="price">Price</button>
+    <button type="button" class="dock-btn" data-widget="callback">Callback</button>
+    <button type="button" class="dock-btn" data-widget="emi">EMI</button>
+    <a href="#" id="floatingWhatsappBtn" target="_blank" rel="noopener" class="dock-btn wa">WhatsApp</a>
+  </div>
+
+  <!-- Mobile Sticky Bottom Enquiry Bar -->
+  <div class="mobile-bottom-bar">
+    <button type="button" data-widget="price">Price</button>
+    <button type="button" data-widget="emi">EMI</button>
+    <a href="#site-visit" class="bar-primary">Book Visit</a>
+    <a href="#" id="mobileWhatsappBtn" target="_blank" rel="noopener" class="bar-wa">WhatsApp</a>
+  </div>
+
+  <!-- Widget Popup Modal -->
+  <div class="widget-modal hidden" id="widgetModal">
+    <div class="widget-card">
+      <div class="widget-head">
+        <h3 id="widgetTitle" class="serif-sub">Quick Enquiry</h3>
+        <button type="button" class="widget-close" id="widgetClose">✕</button>
+      </div>
+      <div id="widgetBody"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

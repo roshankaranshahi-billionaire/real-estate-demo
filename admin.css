@@ -1,0 +1,31 @@
+:root {
+  --bg: #F5F2EC; --card: #FFFFFF; --gold: #B39056; --ink: #2B2622; --muted: #66605A; --line: #DDD6CB;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, sans-serif; background: var(--bg); color: var(--ink); }
+.admin-header {
+  background: var(--ink); color: #fff; padding: 18px 24px;
+  display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
+}
+.admin-header p { font-size: 13px; color: #D8CFC2; }
+.btn-outline { color: #fff; border: 1px solid var(--gold); padding: 8px 14px; border-radius: 6px; text-decoration: none; }
+.admin-container { width: min(1140px, 94%); margin: 24px auto; display: grid; gap: 20px; }
+.kpi-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.kpi { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px; }
+.kpi strong { display: block; font-size: 22px; color: var(--gold); }
+.panel { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+.panel h2 { margin-bottom: 14px; font-size: 18px; }
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+label { display: flex; flex-direction: column; gap: 5px; font-size: 13px; color: var(--muted); }
+input, select, button { padding: 10px; border-radius: 7px; border: 1px solid var(--line); font-size: 14px; }
+button { background: var(--gold); color: #fff; border: none; font-weight: 600; cursor: pointer; }
+.checks-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 10px; }
+.upload-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; align-items: center; }
+.dropzone { border: 2px dashed var(--gold); border-radius: 10px; padding: 18px; text-align: center; cursor: pointer; background: #FAF7F2; }
+.preview-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin-top: 14px; }
+.preview-grid img { width: 100%; height: 110px; object-fit: cover; border-radius: 8px; }
+.panel-top { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+.filters { display: flex; gap: 8px; flex-wrap: wrap; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { padding: 10px; border-bottom: 1px solid var(--line); text-align: left; }
